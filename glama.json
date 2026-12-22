@@ -1,5 +1,8 @@
 {
   "maintainers": [
     "cryptowhaleinsights-ux"
-  ]
+  ],
+  "description": "Real-time crypto whale intelligence MCP server — 56+ free tools, no API key required. Whale tracking, alerts, funding rates, sentiment, and permanent archives across 14 chains.",
+  "homepage": "https://cryptowhaleinsights.com",
+  "endpoint": "https://cryptowhaleinsights.com/mcp"
 }
