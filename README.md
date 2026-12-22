@@ -2,24 +2,29 @@
 
 Real-time crypto whale intelligence MCP server — free, read-only, no API key required.
 
-*Live Endpoint:* https://cryptowhaleinsights.com/mcp  
-*Guide:* [cryptowhaleinsights.com/mcp-guide](https://cryptowhaleinsights.com/mcp-guide)
+**Live Endpoint:** https://cryptowhaleinsights.com/mcp  
+**Guide:** https://cryptowhaleinsights.com/mcp-guide
 
 ---
-Tools (56+)
+
+## Tools (56+)
+
 The server exposes tools covering:
-•  Whale tracking: movements, activity, daily/monthly summaries across 14 blockchains (BTC, ETH, SOL, BSC, Base, ARB, Polygon, TON, SUI, Hyperliquid, TRX, SEI, INJ, APT)
-•  Golden alerts: live snapshot + history
-•  Market data: Fear & Greed index, Market Pulse, Heatmap, Narratives
-•  Funding rates + historical archives
-•  Social sentiment + history
-•  Stablecoin flows + history
-•  Analyst personas (10) with live win-rate and return stats
-•  Leverage Radar + history and accuracy
-•  Other: Gas prices, Bridge flows, Burn tracker, Liquidations, Airdrops
-•  Archives: permanent monthly summaries for most data types
-•  Status: platform health, live stats, and system status
+
+- Whale tracking: movements, activity, daily/monthly summaries across 14 blockchains (BTC, ETH, SOL, BSC, Base, ARB, Polygon, TON, SUI, Hyperliquid, TRX, SEI, INJ, APT)
+- Golden alerts: live snapshot + history
+- Market data: Fear & Greed index, Market Pulse, Heatmap, Narratives
+- Funding rates + historical archives
+- Social sentiment + history
+- Stablecoin flows + history
+- Analyst personas (10) with live win-rate and return stats
+- Leverage Radar + history and accuracy
+- Other: Gas prices, Bridge flows, Burn tracker, Liquidations, Airdrops
+- Archives: permanent monthly summaries for most data types
+- Status: platform health, live stats, and system status
+
 For the complete and always up-to-date list of tools, query the live endpoint directly.
+
 ---
 
 ## Quick Connect
