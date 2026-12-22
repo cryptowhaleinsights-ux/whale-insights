@@ -59,3 +59,15 @@ Permanent monthly archives are maintained for whale activity, alerts, funding ra
 - Live MCP endpoint: https://cryptowhaleinsights.com/mcp
 - Platform: https://cryptowhaleinsights.com
 - Usage Policy: https://cryptowhaleinsights.com/api-usage
+
+---
+
+## Example Prompts
+
+Try asking your AI agent:
+
+- What are the latest whale movements on Solana?
+- What is the current Fear & Greed index?
+- Show me BTC funding rates and recent history
+- Give me today's analyst summaries
+- What is the whale activity summary for the last 7 days?
