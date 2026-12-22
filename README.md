@@ -1,40 +1,28 @@
 # CryptoWhaleInsights MCP Server
 
-Real-time crypto whale intelligence MCP server — 56 tools, no API key required.
-**Endpoint:** `https://cryptowhaleinsights.com/mcp`
+Real-time crypto whale intelligence MCP server — free, read-only, no API key required.
+
+*Live Endpoint:* https://cryptowhaleinsights.com/mcp  
+*Guide:* [cryptowhaleinsights.com/mcp-guide](https://cryptowhaleinsights.com/mcp-guide)
 
 ---
-
-## Tools (56 tools, no auth required)
-
-- Whale signals across 14 blockchains (BTC, ETH, SOL, BSC, Base, ARB, Polygon, TON, SUI, Hyperliquid, TRX, SEI, INJ, APT)
-- Golden alerts with AI-powered confidence scoring
-- Fear & Greed index + 90-day daily history
-- Funding rates (Gate.io, MEXC, Kraken, OKX, Binance Futures, Bybit) + history
-- Social sentiment for 100+ tokens
-- Arbitrage opportunities across exchanges
-- Stablecoin flows (DefiLlama) + history
-- Analyst signals & daily AI summaries (10 analyst personas)
-- Platform stats & live data
-- Whale movement history & daily summary
-- Market context snapshot (8 data sources in one call)
-- Public news feed archive
-- Weekly Alpha reports index
-- Golden alerts history + snapshot
-- Sentiment, fear/greed, funding rate historical archives
-- Market Pulse daily history (BUY/SELL/NEUTRAL verdict + confidence + regime)
-- Gas price history across 14 chains (ETH, BNB, ARB, POLY, BASE + SOL)
-- Narrative & sector history (15 sectors ranked by strength + market cap change)
-- Cross-chain bridge flow history (volume USD + tx count + top protocol)
-- Whale wallet score history (composite 0-100 score: win rate + avg return)
-- Leverage Radar daily history (pressure score + regime + top assets)
-- Leverage pick accuracy summary (win rate + avg return across all recorded picks)
-- Analyst signal archive (paginated, period/outcome filters, up to 365 days)
-- API & system status
-
+Tools (56+)
+The server exposes tools covering:
+•  Whale tracking: movements, activity, daily/monthly summaries across 14 blockchains (BTC, ETH, SOL, BSC, Base, ARB, Polygon, TON, SUI, Hyperliquid, TRX, SEI, INJ, APT)
+•  Golden alerts: live snapshot + history
+•  Market data: Fear & Greed index, Market Pulse, Heatmap, Narratives
+•  Funding rates + historical archives
+•  Social sentiment + history
+•  Stablecoin flows + history
+•  Analyst personas (10) with live win-rate and return stats
+•  Leverage Radar + history and accuracy
+•  Other: Gas prices, Bridge flows, Burn tracker, Liquidations, Airdrops
+•  Archives: permanent monthly summaries for most data types
+•  Status: platform health, live stats, and system status
+For the complete and always up-to-date list of tools, query the live endpoint directly.
 ---
 
-## Connect
+## Quick Connect
 
 ### Claude Desktop / Cursor / Windsurf
 
@@ -45,4 +33,24 @@ Real-time crypto whale intelligence MCP server — 56 tools, no API key required
       "url": "https://cryptowhaleinsights.com/mcp"
     }
   }
-}`
+}
+
+---
+
+## Archive
+
+Permanent monthly archives are maintained for whale activity, alerts, funding rates, sentiment, and more. Historical data is retained long-term.
+
+---
+
+## Rate Limit
+
+120 requests per minute per IP.
+
+---
+
+## Links
+
+- Live MCP endpoint: https://cryptowhaleinsights.com/mcp
+- Platform: https://cryptowhaleinsights.com
+- Usage Policy: https://cryptowhaleinsights.com/api-usage
