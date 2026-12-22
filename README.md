@@ -40,7 +40,7 @@ For the complete and always up-to-date list of tools, query the live endpoint di
   }
 }
 
----
+```
 
 ## Archive
 
